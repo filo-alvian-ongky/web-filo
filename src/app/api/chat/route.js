@@ -28,7 +28,7 @@ async function pickModel(apiKey) {
   if (!res.ok) throw new Error(`Daftar model gagal: ${JSON.stringify(data.error ?? data)}`);
   const valid = (data.models ?? []).filter((m) => m.supportedGenerationMethods?.includes("generateContent"));
   if (!valid.length) throw new Error("API key tidak punya akses ke model teks.");
-  const name = (valid.find((m) => m.name.includes("flash")) ?? valid[0]).name;
+  const name = (valid.find((m) => m.name === "models/gemini-2.5-flash") ?? valid.find((m) => m.name.includes("flash") && !/tts|image|audio|live/.test(m.name)) ?? valid[0]).name;
   cachedModel = { name, at: Date.now() };
   return name;
 }
