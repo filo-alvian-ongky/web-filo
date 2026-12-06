@@ -14,7 +14,7 @@ export const profile = {
   firstName: "Filo",
   role: { id: "Mahasiswa Ilmu Komputer", en: "Computer Science Student" },
   campus: "BINUS University",
-  domain: "FiloAlvian.co m",
+  domain: "FiloAlvian.com",
   email: "contact@filoalvian.com",
   phone: "+62 (821) 4046-4565",
   phoneHref: "tel:+6282140464565",
