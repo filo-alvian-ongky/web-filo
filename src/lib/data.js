@@ -14,8 +14,8 @@ export const profile = {
   firstName: "Filo",
   role: { id: "Mahasiswa Ilmu Komputer", en: "Computer Science Student" },
   campus: "BINUS University",
-  domain: "FiloAlvian.com",
-  email: "filoalvianongky@gmail.com",
+  domain: "FiloAlvian.co m",
+  email: "contact@filoalvian.com",
   phone: "+62 (821) 4046-4565",
   phoneHref: "tel:+6282140464565",
   photo: "/profile.jpeg",
@@ -55,7 +55,7 @@ export const cvProfile = {
     },
   },
   contacts: [
-    { label: { id: "Email", en: "Email" }, value: "filoalvianongky@gmail.com", href: "mailto:filoalvianongky@gmail.com" },
+    { label: { id: "Email", en: "Email" }, value: "contact@filoalvian.com", href: "mailto:contact@filoalvian.com" },
     { label: { id: "Telepon", en: "Phone" }, value: "+62 821-4046-4565", href: "tel:+6282140464565" },
     { label: { id: "Website", en: "Website" }, value: "FiloAlvian.com", href: "https://filoalvian.com" },
     { label: { id: "LinkedIn", en: "LinkedIn" }, value: "linkedin.com/in/filoalvianongky", href: "https://www.linkedin.com/in/filoalvianongky/" },
@@ -71,7 +71,7 @@ export const navItems = [
 ];
 
 export const contactLinks = [
-  { name: "Gmail", detail: profile.email, iconPath: "/gmail.jpg", href: `mailto:${profile.email}` },
+  { name: "Email", detail: profile.email, iconPath: "/gmail.jpg", href: `mailto:${profile.email}` },
   { name: "Instagram", detail: "@filoalvianongky", iconPath: "/ig.jpg", href: "https://instagram.com/filoalvianongky" },
   { name: "WhatsApp", detail: profile.phone, iconPath: "/wa.png", href: "https://wa.me/6282140464565" },
 ];

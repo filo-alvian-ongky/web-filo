@@ -14,7 +14,7 @@ import Turnstile from "./ui/Turnstile";
 import { btn } from "./ui/styles";
 
 // Nama kanal untuk statistik: "Gmail" → email, lainnya huruf kecil (instagram, whatsapp)
-const channelOf = (name) => (name === "Gmail" ? "email" : name.toLowerCase());
+const channelOf = (name) => (name === "Email" ? "email" : name.toLowerCase());
 
 // Site key Turnstile (publik). Belum diisi → form disembunyikan, sheet hanya menampilkan link kontak.
 const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
